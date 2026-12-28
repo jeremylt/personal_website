@@ -11,5 +11,6 @@ Contents
 
    research-software/index.rst
    battletech/index.rst
+   asymmetric-warfare/index.rst
    birds/index.rst
    sturm-der-liebe/index.rst
