@@ -4,7 +4,7 @@ Asymmetric Games
 This section details games with asymmetric components or other warfare related games and my thoughts on the play experience against the goal of creating a skirmish game that offers the feel of asymmetrical warfare.
 
 
-`Cuba Libre <https://en.wikipedia.org/wiki/COIN_(board_game)>` (COIN Series, Volume II)
+`Cuba Libre <https://en.wikipedia.org/wiki/COIN_(board_game)>`_ (COIN Series, Volume II)
 ================================================================================
 
 The COIN series simulates historical insurgency warfare.
